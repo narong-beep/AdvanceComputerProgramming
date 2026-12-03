@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "firstCSharpApp/1.0.0": {
+        "runtime": {
+          "firstCSharpApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "firstCSharpApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.exe
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.deps.json
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.runtimeconfig.json
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.runtimeconfig.dev.json
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.dll
+D:\C#\firstCSharpApp\bin\Debug\net11.0\firstCSharpApp.pdb
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.AssemblyInfoInputs.cache
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.AssemblyInfo.cs
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.csproj.CoreCompileInputs.cache
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.dll
+D:\C#\firstCSharpApp\obj\Debug\net11.0\refint\firstCSharpApp.dll
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.pdb
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSharpApp.genruntimeconfig.cache
+D:\C#\firstCSharpApp\obj\Debug\net11.0\ref\firstCSharpApp.dll
+D:\C#\firstCSharpApp\obj\Debug\net11.0\firstCSh.5411AB11.Up2Date
