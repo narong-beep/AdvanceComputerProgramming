@@ -1,0 +1,16 @@
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.AssemblyInfoInputs.cache
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.AssemblyInfo.cs
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.csproj.CoreCompileInputs.cache
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.exe
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.deps.json
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.runtimeconfig.json
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.runtimeconfig.dev.json
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.dll
+D:\C#\Chapter02\bin\Debug\net11.0\Chapter02.pdb
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.dll
+D:\C#\Chapter02\obj\Debug\net11.0\refint\Chapter02.dll
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.pdb
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.genruntimeconfig.cache
+D:\C#\Chapter02\obj\Debug\net11.0\ref\Chapter02.dll
+D:\C#\Chapter02\obj\Debug\net11.0\Chapter02.csproj.Up2Date
