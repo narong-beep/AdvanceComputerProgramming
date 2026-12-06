@@ -1,0 +1,16 @@
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfoInputs.cache
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.AssemblyInfo.cs
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.csproj.CoreCompileInputs.cache
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.exe
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.deps.json
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.json
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.runtimeconfig.dev.json
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.dll
+D:\C#\Chapter03\bin\Debug\net10.0\Chapter03Workshop.pdb
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.dll
+D:\C#\Chapter03\obj\Debug\net10.0\refint\Chapter03Workshop.dll
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.pdb
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter03Workshop.genruntimeconfig.cache
+D:\C#\Chapter03\obj\Debug\net10.0\ref\Chapter03Workshop.dll
+D:\C#\Chapter03\obj\Debug\net10.0\Chapter0.55D560DD.Up2Date
