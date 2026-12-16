@@ -1,0 +1,16 @@
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.exe
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.deps.json
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.runtimeconfig.json
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.runtimeconfig.dev.json
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.dll
+D:\C#\Assignment02\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.pdb
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.AssemblyInfoInputs.cache
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.AssemblyInfo.cs
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.csproj.CoreCompileInputs.cache
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.dll
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\refint\ShippingAssignment.dll
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.pdb
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.genruntimeconfig.cache
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\ref\ShippingAssignment.dll
+D:\C#\Assignment02\ShippingAssignment\obj\Debug\net11.0\Shipping.2504D987.Up2Date
