@@ -1,0 +1,16 @@
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.exe
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.deps.json
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.runtimeconfig.json
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.runtimeconfig.dev.json
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.dll
+D:\C#\Chapter05\bin\Debug\net8.0\StudentScoreReport.pdb
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.AssemblyInfoInputs.cache
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.AssemblyInfo.cs
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.csproj.CoreCompileInputs.cache
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.dll
+D:\C#\Chapter05\obj\Debug\net8.0\refint\StudentScoreReport.dll
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.pdb
+D:\C#\Chapter05\obj\Debug\net8.0\StudentScoreReport.genruntimeconfig.cache
+D:\C#\Chapter05\obj\Debug\net8.0\ref\StudentScoreReport.dll
+D:\C#\Chapter05\obj\Debug\net8.0\StudentS.8FEAF25C.Up2Date
