@@ -1,0 +1,16 @@
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.exe
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.deps.json
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.runtimeconfig.json
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.runtimeconfig.dev.json
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.dll
+D:\C#\Assignment04\bin\Debug\net8.0\Assignment04.pdb
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.AssemblyInfoInputs.cache
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.AssemblyInfo.cs
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.csproj.CoreCompileInputs.cache
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.dll
+D:\C#\Assignment04\obj\Debug\net8.0\refint\Assignment04.dll
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.pdb
+D:\C#\Assignment04\obj\Debug\net8.0\Assignment04.genruntimeconfig.cache
+D:\C#\Assignment04\obj\Debug\net8.0\ref\Assignment04.dll
+D:\C#\Assignment04\obj\Debug\net8.0\Assignme.217C5A97.Up2Date
